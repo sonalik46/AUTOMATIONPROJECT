@@ -44,5 +44,3 @@ test('Order a Samsung smartphone with price 10000 on Amazon', async ({ page }) =
  
 });
 
-
-}}}}}}}
