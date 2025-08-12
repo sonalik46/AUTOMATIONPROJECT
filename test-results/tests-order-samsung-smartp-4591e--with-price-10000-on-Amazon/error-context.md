@@ -1,0 +1,252 @@
+# Page snapshot
+
+```yaml
+- navigation "Shortcuts menu":
+  - heading "Skip to" [level=2]
+  - list "Skip to":
+    - listitem:
+      - link "main content":
+        - /url: "#skippedLink"
+        - text: Main content
+    - listitem:
+      - link "Results":
+        - /url: .s-asin a:has(h2)
+    - listitem:
+      - link "Filters":
+        - /url: "#s-skipLinkTargetForFilterOptions"
+    - listitem:
+      - button "Filters"
+  - heading "Keyboard shortcuts" [level=2]
+  - list "Keyboard shortcuts":
+    - listitem:
+      - link "Search, alt, forward slash"
+    - listitem:
+      - link "Cart, shift, alt, c"
+    - listitem:
+      - link "Home, shift, alt, h"
+    - listitem:
+      - link "Your orders, shift, alt, o"
+    - listitem:
+      - button "Show/hide shortcuts, shift, alt, z"
+  - text: To move between items, use your keyboard's up or down arrows.
+- banner:
+  - navigation "Primary":
+    - link "Amazon.in":
+      - /url: /ref=nav_logo
+      - text: .in
+    - button "Delivering to Mumbai 400022 Update location"
+    - search:
+      - text: All
+      - combobox "Select the department you want to search in":
+        - option "All Categories" [selected]
+        - option "Alexa Skills"
+        - option "Amazon Devices"
+        - option "Amazon Fashion"
+        - option "Amazon Fresh"
+        - option "Amazon Fresh Meat"
+        - option "Amazon Pharmacy"
+        - option "Appliances"
+        - option "Apps & Games"
+        - option "Audible Audiobooks"
+        - option "Baby"
+        - option "Beauty"
+        - option "Books"
+        - option "Car & Motorbike"
+        - option "Clothing & Accessories"
+        - option "Collectibles"
+        - option "Computers & Accessories"
+        - option "Deals"
+        - option "Electronics"
+        - option "Furniture"
+        - option "Garden & Outdoors"
+        - option "Gift Cards"
+        - option "Grocery & Gourmet Foods"
+        - option "Health & Personal Care"
+        - option "Home & Kitchen"
+        - option "Industrial & Scientific"
+        - option "Jewellery"
+        - option "Kindle Store"
+        - option "Luggage & Bags"
+        - option "Luxury Beauty"
+        - option "Movies & TV Shows"
+        - option "MP3 Music"
+        - option "Music"
+        - option "Musical Instruments"
+        - option "Office Products"
+        - option "Pet Supplies"
+        - option "Prime Video"
+        - option "Shoes & Handbags"
+        - option "Software"
+        - option "Sports, Fitness & Outdoors"
+        - option "Subscribe & Save"
+        - option "Tools & Home Improvement"
+        - option "Toys & Games"
+        - option "Under ₹500"
+        - option "Video Games"
+        - option "Watches"
+      - searchbox "Search Amazon.in": Samsung smartphone
+      - button "Go"
+    - link "Choose a language for shopping in Amazon India. The current selection is English (EN).":
+      - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+      - img "India"
+      - text: EN
+    - link "Hello, sign in Account & Lists":
+      - /url: https://www.amazon.in/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%2Fref%3Dnb_sb_noss%2F%3F_encoding%3DUTF8%26field-keywords%3DSamsung%2520smartphone%26url%3Dsearch-alias%253Daps%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+    - link "Returns & Orders":
+      - /url: /gp/css/order-history?ref_=nav_orders_first
+    - link "0 items in cart":
+      - /url: /gp/cart/view.html?ref_=nav_cart
+    - button "Open All Categories Menu": All
+    - list:
+      - listitem:
+        - link "Fresh":
+          - /url: /fresh?ref_=nav_cs_grocery
+      - listitem:
+        - link "MX Player":
+          - /url: /minitv?ref_=nav_avod_desktop_topnav
+      - listitem:
+        - link "Sell":
+          - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+      - listitem:
+        - link "Bestsellers":
+          - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+      - listitem:
+        - link "Today's Deals":
+          - /url: /deals?ref_=nav_cs_gb
+      - listitem:
+        - link "Mobiles":
+          - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+      - listitem:
+        - link "Prime":
+          - /url: /prime?ref_=nav_cs_primelink_nonmember
+      - listitem:
+        - link "Customer Service":
+          - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+      - listitem:
+        - link "Electronics":
+          - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+      - listitem:
+        - link "Fashion":
+          - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+      - listitem:
+        - link "New Releases":
+          - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+      - listitem:
+        - link "Home & Kitchen":
+          - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+      - listitem:
+        - link "Amazon Pay":
+          - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+      - listitem:
+        - link "Computers":
+          - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+      - listitem:
+        - link "Books":
+          - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+      - listitem:
+        - link "Beauty & Personal Care":
+          - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+      - listitem:
+        - link "Home Improvement":
+          - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+      - listitem:
+        - link "Car & Motorbike":
+          - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+      - listitem:
+        - link "Toys & Games":
+          - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+      - listitem:
+        - link "Video Games":
+          - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+      - listitem:
+        - link "Sports, Fitness & Outdoors":
+          - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+      - listitem:
+        - link "Gift Cards":
+          - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+      - listitem:
+        - link "Health, Household & Personal Care":
+          - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+      - listitem:
+        - link "Grocery & Gourmet Foods":
+          - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+      - listitem:
+        - link "Custom Products":
+          - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+      - listitem:
+        - link "Baby":
+          - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+      - listitem:
+        - link "AmazonBasics":
+          - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+      - listitem:
+        - link "Pet Supplies":
+          - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+      - listitem:
+        - link "Subscribe & Save":
+          - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+      - listitem:
+        - link "Audible":
+          - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+      - listitem:
+        - link "Gift Ideas":
+          - /url: /gcx/-/gfhz/?ref_=nav_cs_giftfinder
+      - listitem:
+        - link "Flights":
+          - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+- 'heading "1-16 of over 10,000 results for \"Samsung smartphone\" Sort by: Featured" [level=1]':
+  - heading "1-16 of over 10,000 results for \"Samsung smartphone\"" [level=2]
+  - text: "Sort by:"
+  - combobox "Sort by:":
+    - option "Featured" [selected]
+    - 'option "Price: Low to High"'
+    - 'option "Price: High to Low"'
+    - option "Avg. Customer Review"
+    - option "Newest Arrivals"
+    - option "Best Sellers"
+- link "Samsung":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/stores/page/0F95AA93-25FA-485B-BAFC-CD509E825335/?_encoding=UTF8&store_ref=SB_A104570024YSLXEHQ1IMJ-A066143818QLGG06T664X&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&lp_asins=B0FDBB2VRC%2CB0FDB6BHS5%2CB0FDB7Z8SD&lp_query=Samsung%20smartphone&lp_slot=auto-sparkle-hsa-tetris&aref=q0QfopuEjX&ref_=sbx_be_s_sparkle_lsi4d_logo&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - img "Samsung"
+- link "New Galaxy M36 5G - Monster AIcon | Sale is Live":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/stores/page/0F95AA93-25FA-485B-BAFC-CD509E825335/?_encoding=UTF8&store_ref=SB_A104570024YSLXEHQ1IMJ-A066143818QLGG06T664X&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&lp_asins=B0FDBB2VRC%2CB0FDB6BHS5%2CB0FDB7Z8SD&lp_query=Samsung%20smartphone&lp_slot=auto-sparkle-hsa-tetris&aref=q0QfopuEjX&ref_=sbx_be_s_sparkle_lsi4d_hl&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+- link "Shop now":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/stores/page/0F95AA93-25FA-485B-BAFC-CD509E825335/?_encoding=UTF8&store_ref=SB_A104570024YSLXEHQ1IMJ-A066143818QLGG06T664X&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&lp_asins=B0FDBB2VRC%2CB0FDB6BHS5%2CB0FDB7Z8SD&lp_query=Samsung%20smartphone&lp_slot=auto-sparkle-hsa-tetris&aref=q0QfopuEjX&ref_=sbx_be_s_sparkle_lsi4d_cta&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - text: Save up to 24% on Samsung
+- link "Samsung":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/stores/page/0F95AA93-25FA-485B-BAFC-CD509E825335/?_encoding=UTF8&store_ref=SB_A104570024YSLXEHQ1IMJ-A066143818QLGG06T664X&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&lp_asins=B0FDBB2VRC%2CB0FDB6BHS5%2CB0FDB7Z8SD&lp_query=Samsung%20smartphone&lp_slot=auto-sparkle-hsa-tetris&aref=q0QfopuEjX&ref_=sbx_be_s_sparkle_lsi4d_ls_dpc&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - img "Samsung"
+- link "Samsung Galaxy M36 5G (Velvet Black, 6 GB RAM, 128 GB Storage)| Circle to Search| Google Gemini| Corning Gorilla Glass Victus+| 7.7mm Slim| AI Enhanced 50 MP OIS Triple Camera| Unmatched Nightography":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDBB2VRC/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_0_img&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - img "Samsung Galaxy M36 5G (Velvet Black, 6 GB RAM, 128 GB Storage)| Circle to Search| Google Gemini| Corning Gorilla Glass Victus+| 7.7mm Slim| AI Enhanced 50 MP OIS Triple Camera| Unmatched Nightography"
+- link "Limited time deal":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDBB2VRC/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_0_badge&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+- link "₹17,499 Eligible for Prime. ₹22,999 (24% off)":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDBB2VRC/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_0_price&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - text: ₹17,499
+  - img "Eligible for Prime."
+  - text: ₹22,999 (24% off)
+- link "Samsung Galaxy M36 5G (Serene Green, 8 GB RAM, 256 GB Storage)| Circle to Search| Google Gemini| Corning Gorilla Glass Victus+| 7.7mm Slim| AI Enhanced 50 MP OIS Triple Camera| Unmatched Nightography":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDB6BHS5/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_1_img&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - img "Samsung Galaxy M36 5G (Serene Green, 8 GB RAM, 256 GB Storage)| Circle to Search| Google Gemini| Corning Gorilla Glass Victus+| 7.7mm Slim| AI Enhanced 50 MP OIS Triple Camera| Unmatched Nightography"
+- link "Limited time deal":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDB6BHS5/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_1_badge&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+- link "₹21,999 Eligible for Prime. ₹27,499 (20% off)":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDB6BHS5/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_1_price&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - text: ₹21,999
+  - img "Eligible for Prime."
+  - text: ₹27,499 (20% off)
+- link "Samsung Galaxy M36 5G (Orange Haze, 8 GB RAM, 256 GB Storage)| Circle to Search| Google Gemini| Corning Gorilla Glass Victus+| 7.7mm Slim| AI Enhanced 50 MP OIS Triple Camera| Unmatched Nightography":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDB7Z8SD/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_2_img&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - img "Samsung Galaxy M36 5G (Orange Haze, 8 GB RAM, 256 GB Storage)| Circle to Search| Google Gemini| Corning Gorilla Glass Victus+| 7.7mm Slim| AI Enhanced 50 MP OIS Triple Camera| Unmatched Nightography"
+- link "Limited time deal":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDB7Z8SD/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_2_badge&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+- link "₹21,999 Eligible for Prime. ₹27,499 (20% off)":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPtgOxBqoa2T6m4cPcnUeFcAAAGYmg0u2woAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICASSu6B/clv1_CEuOPUxokZA0iHrVH70EnA__WXBhYIIsvpcYpC2Gzb9L139joSvgHP018HHz9hvVjq0yzpNb3X7OfU1uAmcAQhJKaAy-D8rpIXkUbEFuGkqtJtpCokfB8IkGXCRjU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7id27b9aLUIL2Wf1aK1xkuNcA7FBIOT3_cq0eVrbNPflr_lLNOSUftX3t52TwY2hb4o39QyN6pY61J6NHao_yWr3JYqfnqDdhxLjmOcuEw9tBLIC6Ktdl5Lf6r3hPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15Fct5hBcbzIrWPCRDVHknqtV_9JwoImkeTX-Rl2schR__BsNJ8wIS-HZq4PQx694iF2CDEHAZzbbRNsm4-LTmJUZUPhPhgDXfdddX7DYfz8obTv-uvKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFzqbqwu3Mkhv-yIsS1s8yxgG-042n093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FAgPJinklgXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwXIZ09yKyF4gVhtjBSVdyqgwtz_I55viNeVXKVdt6NNxK-TIJxMvNrSmKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5u9UVOfCPlMi1ZcI7acptrDns8RdMLIkAxWRuFMm1EnYlY0euCYFlzcAoIutInlo6Oh-Bek-G3LtogHhEw2fPcNN2GGd23T0WesQSotokPXFMKYzsB3pJ1h2CKi2aZIIW--Ml0aIUGD11avgj0uOZbIQrQTvevoVkabFZ9mcMMll3Yo-5hWlLKT8xiguWWlC9DISOpEZ8Po-48kpD6Wy4g8Kbo0eCuk_n3Xi8UuZVgtwobvyPI6-U8Afd1eEcpKittMu2_MIAqJnNKoPUONf5BjOgTgflOsdwXESyshUpaIa9KepRqyaF5e57ICndrPqEl8Zy576qc5EtMzHmz5EDKL0DUyFmT5jIm0hQaeKBDNFUDN0jSpQuoPk6cS-fc_1TR9iG7MJG2RG3tl7JItw-GyqCbNQxdZf_xWJJ3ya98bAATmme3gKGavJG2LHYIhu8LF88aU37aEOYY7O-sksv5qLNz1GlDozrrTRNXtOhsEYRFPycrM0ogH8Iz90l7HxNmoQ13HGxmiyQlTnF9PXLeWUC3yIkfNz50wXFyOkDNt3b0FZyzMLkYjEPJDmMFibs6XIv0mvJ7IaGIpy52apfOMgfpEQpedgzYEuGKfqZMaDg31-hl5tByiloxrMTWL52j22sjdnvotabRR9yDyBOwTj5YYyg-eqrFNMNJiYd5j2HxxLdjUnXLQX_ObHAz8k5S1OqC44-QJ4t4nRcHwrt5TnQYoe8pHDpEqosn8BGblCquLpLxGae2KZttaVEY2iDJBkNv7C468uH99S5OgleJVx8DfXRMBveGOjy9IbgrLJ8ifrChj_tI7U5HqnLQQilprNBtav8XxLsfTAcQifWSTd1lOuL4XZgYwHm9doY7X3oZgC6KCRnT8Cb4mZ1yJXrO_fnlHN4XyBdjSmFjkqGsnHZEhFRlBWJIJu10kj_7fudL_heofNMqsUe0-YoVwReMBj5gIJ1cOZbVunG0-Hp_S9GxDdFxhFsi9YCrDPxLOCWUwHIm8nvLxGJgR5nYvEOa_ApxLWyvYdK8Bu6IA4Hm4UDXq71bjSg1FFDyrCBLfwjGCOJGSiG0Zwx8YaOAwKIS1GNOI027eLQTujZzVzoo/https://www.amazon.in/gp/aw/d/B0FDB7Z8SD/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=6fa7aabef296cc287ed5dd8ddf74dbcf&hsa_cr_id=0&qid=1754931211&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&ref_=sbx_be_s_sparkle_lsi4d_asin_2_price&pd_rd_w=rmDxz&content-id=amzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68%3Aamzn1.sym.cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_p=cbe1d71a-30e3-45dc-b787-bad221b13c68&pf_rd_r=BPXS6CWH8VMTMCEMJG6D&pd_rd_wg=GgHag&pd_rd_r=bed3e3c2-3eb5-4ec3-81df-8532ea8ec8f7
+  - text: ₹21,999
+  - img "Eligible for Prime."
+  - text: ₹27,499 (20% off)
+- button "Leave feedback on Sponsored ad": Sponsored
+- heading "Results" [level=2]
+- text: Check each product page for other buying options.
+- list
+```
